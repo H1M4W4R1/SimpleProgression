@@ -59,4 +59,10 @@ Override `OnExperienceChanged`, `OnExperienceAdded`, and `OnExperienceTaken` on 
 
 `ProgressionOperations` reports successful experience/level changes and expected failures such as invalid amounts, insufficient experience, overflow, missing controllers, invalid level curves, and reaching a finite maximum level.
 
+## Examples included
+
+- `Scene - Progression.unity`: exposes runtime Unity UI for experience rewards, level jumps, spending experience, max-level checks, reset, and full-flow cases.
+- `ExampleProgressionScene`: scene driver with runtime buttons and a context menu action for replaying the example.
+- `ExampleProgressionController`: sample level controller with a finite max level and quadratic experience curve.
+
 Use explicit types and indexed `for` loops in integrations to match the repository style.
